@@ -20,8 +20,8 @@ To perform in-depth exploratory data analysis on Netflix's content dataset and a
 ```
 Day_02/
 ├── README.md                                                                # Project documentation
-├── 2_Cracking_the_Code_An_Inside_Look_at_Netflix's_Content_Strategy.ipynb  # Main tutorial notebook
-└── Assignment_Netflix_Content_Analysis.ipynb                                # Assignment solution notebook
+├── In-Depth Exploratory Data Analysis (EDA).ipynb                           # Main tutorial notebook
+└── netflix_titles.cvs                                                       # dataset
 ```
 
 ## Analysis Workflow
